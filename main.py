@@ -20,7 +20,8 @@ One word, one throat, no delivery date promised.
 import os
 
 # The entry itself: one word for the speed, then a note of seven
-# words in which every packet pauses to clear its throat.
+# words in which every packet pauses to clear its throat. The
+# pause is the diagnosis; no speed test is required.
 WORD = "CoughFi"
 NOTE = "Every packet pauses to clear its throat."
 ENTRY = f"{WORD}. {NOTE}"
